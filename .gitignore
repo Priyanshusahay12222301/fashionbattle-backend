@@ -1,0 +1,14 @@
+node_modules/
+.env
+npm-debug.log
+.DS_Store
+coverage/
+
+# Firebase sensitive files
+serviceAccountKey.json
+*-firebase-adminsdk-*.json
+.firebase/
+.firebaserc
+
+# Functions dependencies
+functions/node_modules/
